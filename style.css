@@ -1,0 +1,101 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    overflow-x: hidden;
+}
+
+.hero {
+    height: 100vh;
+    position: relative;
+    background: hsl(0, 17%, 92%);
+}
+
+.headline {
+    position: absolute;
+    top: 50%;
+    left: 0;
+    transform: translateY(-50%);
+    font-size: 8vw;
+    font-weight: bold;
+    background: #47d17c;
+    color: black;
+    padding-left: 24%;
+    z-index: 2;
+    clip-path: inset(0 100% 0 0);
+    white-space: nowrap;
+}
+
+.car {
+    position: absolute;
+    top: 50%;
+    left: -300px;
+    width: 500px;
+    transform: translateY(-50%);
+    z-index: 3;
+}
+
+.stats {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    z-index: 4;
+}
+
+.stat {
+    position: absolute;
+    padding: 20px 30px;
+    border-radius: 15px;
+    font-size: 2rem;
+    font-weight: bold;
+    opacity: 0;
+    pointer-events: auto;
+}
+
+.stat span {
+    display: block;
+    font-size: 0.9rem;
+    font-weight: normal;
+    margin-top: 5px;
+}
+
+.stat:nth-child(1) {
+    top: 8%;
+    left: 4%;
+}
+
+.stat:nth-child(2) {
+    top: 12%;
+    right: 5%;
+}
+
+.stat:nth-child(3) {
+    bottom: 22%;
+    left: 6%;
+}
+
+.stat:nth-child(4) {
+    bottom: 15%;
+    right: 4%;
+}
+
+.yellow {
+    background: #d6f04c;
+}
+
+.dark {
+    background: #333;
+    color: white;
+}
+
+.blue {
+    background: #6db4da;
+}
+
+.orange {
+    background: #ff6b2d;
+}
